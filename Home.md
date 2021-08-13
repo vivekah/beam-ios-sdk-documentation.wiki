@@ -1,7 +1,9 @@
 # Beam iOS SDK - Quickstart Guide
 ## What's Beam?
 
-The Beam SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. Our carbon offset integration achieves this by allowing customers to (a) choose how the brand will offset the carbon from each purchase, and (b) track the tangible environmental outcomes achieved through the selected method of offsetting towards meaningful goals. Customers love that they have a free way to tangibly make an impact in the fight against climate change and feel a deeper connection to brands who've helped them do so, resulting in higher purchase frequency and average order value.
+The Beam SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. The integration achieves this by providing functionality for customers to choose a social impact organization for the brand to support, at no extra cost. Customers love that they have a free way to give back to causes that matter to them and feel a deeper connection to brands that provide a sense of community around shared purpose, resulting in higher purchase frequency and average order value.
+
+For more information on what we do, visit our [website](https://beamimpact.com/)!
 
 ## Support
 * Please feel free to reach out regarding any issues or feedback about the iOS SDK -  <alex@beamimpact.com>
