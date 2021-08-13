@@ -1,7 +1,9 @@
 # Beam iOS SDK - Quickstart Guide
 ## What's Beam?
 
-The Beam SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. The integration achieves this by providing functionality for customers to choose a social impact organization for the brand to support, at no extra cost. Customers love that they have a free way to give back to causes that matter to them and feel a deeper connection to brands that provide a sense of community around shared purpose, resulting in higher purchase frequency and average order value.
+The Beam SDK enables brands to connect with their customers over shared values, not transactional discounts, to build stronger loyalty. The integration achieves this by providing functionality for customers to donate part of each order to a nonprofit that they choose while checking out, at no extra cost. Customers love that they have a free way to give back to causes that matter to them and feel a deeper connection to brands that provide a sense of community around shared purpose, resulting in higher purchase frequency and average order value.
+
+For more information on what we do, visit our [website](https://beamimpact.com/)!
 
 For more information on what we do, visit our [website](https://beamimpact.com/)!
 
