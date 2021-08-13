@@ -5,8 +5,6 @@ The Beam SDK enables brands to connect with their customers over shared values, 
 
 For more information on what we do, visit our [website](https://beamimpact.com/)!
 
-For more information on what we do, visit our [website](https://beamimpact.com/)!
-
 ## Support
 * Please feel free to reach out regarding any issues or feedback about the iOS SDK -  <alex@beamimpact.com>
 
